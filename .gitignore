@@ -22,9 +22,6 @@ package-lock.json
 !.vscode/extensions.json
 !.vscode/tasks.json
 
-# Drafts - DO NOT PUBLISH (local only)
-_drafts*/
-_archives*/
 # Misc
 _sass/vendors
 assets/js/dist
