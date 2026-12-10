@@ -1,0 +1,290 @@
+/* ===========================================
+   KSA Unis custom home page
+   Change the colors here. That is it.
+   =========================================== */
+
+:root {
+  --ksa-accent: #16a34a;
+  --ksa-accent-soft: rgba(22, 163, 74, 0.14);
+  --ksa-accent-2: #0d9488;
+  --ksa-radius: 18px;
+}
+
+.ksa-landing a {
+  text-decoration: none;
+}
+
+/* Hero */
+
+.ksa-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 3rem 2rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--ksa-radius);
+  background:
+    radial-gradient(120% 150% at 100% 0%, var(--ksa-accent-soft), transparent 55%),
+    radial-gradient(90% 120% at 0% 100%, rgba(13, 148, 136, 0.12), transparent 55%),
+    var(--bs-secondary-bg);
+  margin-bottom: 2.5rem;
+}
+
+.ksa-pill {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: var(--ksa-accent-soft);
+  color: var(--ksa-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ksa-hero h1 {
+  margin: 1rem 0 0.75rem;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.ksa-lead {
+  max-width: 34rem;
+  font-size: 1.05rem;
+  color: var(--bs-secondary-color);
+  margin-bottom: 1.5rem;
+}
+
+.ksa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.ksa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 1px solid var(--bs-border-color);
+  color: var(--bs-body-color);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.ksa-btn:hover {
+  transform: translateY(-1px);
+  color: var(--bs-body-color);
+}
+
+.ksa-btn-primary {
+  background: var(--ksa-accent);
+  border-color: var(--ksa-accent);
+  color: #fff;
+}
+
+.ksa-btn-primary:hover {
+  filter: brightness(1.06);
+  color: #fff;
+}
+
+.ksa-btn-ghost {
+  background: transparent;
+}
+
+.ksa-note {
+  margin: 1.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+}
+
+.ksa-disclaimer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 1rem 0 0;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
+}
+
+/* Sections */
+
+.ksa-section {
+  margin-bottom: 2.5rem;
+}
+
+.ksa-section-head {
+  margin-bottom: 1rem;
+}
+
+.ksa-section-head h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.4rem;
+}
+
+.ksa-section-head p {
+  margin: 0;
+  color: var(--bs-secondary-color);
+}
+
+.ksa-link {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ksa-accent);
+}
+
+.ksa-link:hover {
+  color: var(--ksa-accent);
+  text-decoration: underline;
+}
+
+.ksa-section-intro {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: var(--bs-secondary-color);
+}
+
+/* Feature cards */
+
+.ksa-card {
+  height: 100%;
+  padding: 1.4rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--ksa-radius);
+  background: var(--bs-body-bg);
+}
+
+.ksa-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.9rem;
+  border-radius: 12px;
+  background: var(--ksa-accent-soft);
+  color: var(--ksa-accent);
+}
+
+.ksa-card h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.4rem;
+}
+
+.ksa-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--bs-secondary-color);
+}
+
+.ksa-post-card {
+  display: block;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.ksa-post-card:hover {
+  border-color: var(--ksa-accent);
+  transform: translateY(-1px);
+  color: inherit;
+}
+
+.ksa-post-date {
+  display: inline-block;
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  color: var(--bs-secondary-color);
+}
+
+/* University card */
+
+.ksa-uni-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--ksa-radius);
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.ksa-uni-card:hover {
+  border-color: var(--ksa-accent);
+  transform: translateY(-1px);
+}
+
+/* Neutralise the theme's link styling inside `.content` so the cards look the same on every page */
+.content a.ksa-uni-card,
+.content a.ksa-uni-card:hover {
+  color: var(--bs-body-color) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid var(--bs-border-color) !important;
+}
+
+.content a.ksa-uni-card:hover {
+  border-bottom: 1px solid var(--ksa-accent) !important;
+}
+
+.ksa-uni-mark {
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 14px;
+  background-color: #fff;
+  background-image: url("/assets/img/uqu/uqu-mark-color.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 2.6rem auto;
+  border: 1px solid var(--bs-border-color);
+  flex-shrink: 0;
+}
+
+.ksa-uni-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ksa-uni-body h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.ksa-uni-body p {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+}
+
+.ksa-badge {
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: var(--bs-secondary-bg);
+  color: var(--bs-secondary-color);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ksa-arrow {
+  color: var(--bs-secondary-color);
+}
+
+@media (max-width: 576px) {
+  .ksa-hero {
+    padding: 2rem 1.25rem;
+  }
+  .ksa-badge,
+  .ksa-arrow {
+    display: none;
+  }
+}
+

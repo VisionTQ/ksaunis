@@ -1,4 +1,66 @@
 ---
-layout: home
-# Index page
+layout: landing
+title: Home
 ---
+
+<link rel="stylesheet" href="{{ '/assets/css/ksaunis.css' | relative_url }}?v=3">
+
+<section class="ksa-hero">
+  <span class="ksa-pill">Student guide · Saudi Arabia</span>
+  <h1>Know your university<br>before you go.</h1>
+  <p class="ksa-lead">
+    Clear guides to Saudi universities and studying abroad, written by students, for students.
+  </p>
+  <div class="ksa-actions">
+    <a class="ksa-btn ksa-btn-primary" href="{{ '/universities/' | relative_url }}">
+      <i class="fas fa-university"></i> Universities
+    </a>
+    <a class="ksa-btn ksa-btn-ghost" href="{{ '/study-abroad/' | relative_url }}">
+      <i class="fas fa-plane-departure"></i> Study abroad
+    </a>
+  </div>
+  <p class="ksa-note">English for now. Arabic is coming later.</p>
+  <p class="ksa-disclaimer">
+    <i class="fas fa-circle-info"></i>
+    Student-made and independent. Not affiliated with any university.
+  </p>
+</section>
+
+<section class="ksa-section">
+  <div class="ksa-section-head">
+    <h2>Where do you want to start?</h2>
+  </div>
+  <div class="row g-3">
+    <div class="col-12 col-md-6">
+      <a class="ksa-card ksa-post-card" href="{{ '/universities/' | relative_url }}">
+        <div class="ksa-icon"><i class="fas fa-university"></i></div>
+        <h3>Universities</h3>
+        <p>Guides for each Saudi university: courses, campus, and the details you actually need.</p>
+        <span class="ksa-post-date">UQU is live, more coming</span>
+      </a>
+    </div>
+    <div class="col-12 col-md-6">
+      <a class="ksa-card ksa-post-card" href="{{ '/study-abroad/' | relative_url }}">
+        <div class="ksa-icon"><i class="fas fa-plane-departure"></i></div>
+        <h3>Study abroad</h3>
+        <p>Applying, scholarships, and life overseas, explained for Saudi students.</p>
+        <span class="ksa-post-date">New guides on the way</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="ksa-section">
+  <div class="ksa-section-head">
+    <h2>Start with UQU</h2>
+    <p>The first university guide is being prepared.</p>
+  </div>
+  <a class="ksa-uni-card" href="{{ '/universities/uqu/' | relative_url }}">
+    <div class="ksa-uni-mark" role="img" aria-label="Umm Al-Qura University logo"></div>
+    <div class="ksa-uni-body">
+      <h3>Umm Al-Qura University</h3>
+      <p>Mecca, Saudi Arabia</p>
+    </div>
+    <i class="fas fa-arrow-right ksa-arrow"></i>
+  </a>
+</section>

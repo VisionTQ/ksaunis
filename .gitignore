@@ -30,3 +30,14 @@ assets/js/dist
 *~
 .DS_Store
 Thumbs.db
+
+# Drafts and archives - DO NOT PUBLISH (local only)
+_drafts*/
+_archives*/
+
+# Editor and agent folders (local only)
+.obsidian
+.opencode
+
+# Local Ruby version
+.ruby-version

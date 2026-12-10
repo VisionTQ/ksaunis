@@ -1,0 +1,42 @@
+<!-- The Footer -->
+
+<style>
+  .ksa-footer-logo { display: inline-block; }
+  .ksa-footer-logo-dark { display: none; }
+  [data-bs-theme="dark"] .ksa-footer-logo-dark { display: inline; }
+  [data-bs-theme="dark"] .ksa-footer-logo-light { display: none; }
+</style>
+
+<footer
+  aria-label="Site Info"
+  class="d-flex flex-column align-items-center justify-content-center text-muted pb-lg-3"
+>
+  <a
+    href="{{ '/' | relative_url }}"
+    class="ksa-footer-logo mb-3"
+    aria-label="KSA Unis home"
+  >
+    <img
+      class="ksa-footer-logo-light"
+      src="{{ '/assets/img/brand/lockup-horizontal.png' | relative_url }}"
+      alt="KSA Unis"
+      height="40"
+    >
+    <img
+      class="ksa-footer-logo-dark"
+      src="{{ '/assets/img/brand/lockup-horizontal-dark.png' | relative_url }}"
+      alt="KSA Unis"
+      height="40"
+    >
+  </a>
+
+  <p class="mb-1">
+    &copy;
+    <time datetime="{{ 'now' | date: '%Y' }}">{{ 'now' | date: '%Y' }}</time>
+    {{ site.social.name }}. Some rights reserved.
+  </p>
+
+  <p class="mb-0 small">
+    Student-made and independent. Not affiliated with any university.
+  </p>
+</footer>

@@ -1,0 +1,35 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* Custom font: Archivo */
+body {
+  font-family: 'Archivo', 'Microsoft Yahei', sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.site-title,
+.dynamic-title,
+.card-title {
+  font-family: 'Archivo', 'Microsoft Yahei', sans-serif !important;
+}
+
+kbd,
+.pagination {
+  font-family: 'Archivo', 'Microsoft Yahei', sans-serif;
+}

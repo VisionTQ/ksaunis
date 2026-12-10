@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">KSA Unis icon</title>
+  <rect width="256" height="256" rx="57.6" fill="#0B5D4B"/>
+  <g transform="translate(17.52 26.86) scale(0.778)">
+    <path fill="#F5F1E8" d="M40 40 H68 V220 H40 Z"/>
+    <path fill="#F5F1E8" d="M164 40 H192 V192 H164 Z"/>
+    <path fill="#F5F1E8" d="M216 40 H244 V192 H216 Z"/>
+    <path fill="#D9A62E" d="M68 104 L68 136 L148 40 L124 40 Z"/>
+    <path fill="#D9A62E" d="M68 136 L68 168 L148 220 L124 220 Z"/>
+    <path fill="#D9A62E" d="M164 192 H244 V220 H164 Z"/>
+  </g>
+</svg>
