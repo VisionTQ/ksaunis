@@ -45,7 +45,7 @@ The site sorts and files it automatically.
 
 1. Write posts with that university's category (e.g. `categories: [KAU]`).
 2. Add a card to `_tabs/universities.md`.
-3. Add a page file like `universities/uqu.md` (copy it, change the title and category).
+3. Add a page file like `universities/uqu.md` (copy it, change the title, category, and set `permalink: /universities/<slug>/` with a trailing slash).
 
 ## Brand
 
